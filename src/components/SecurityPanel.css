@@ -1,0 +1,64 @@
+.security-panel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.status-badge.secure {
+    background: rgba(0, 200, 83, 0.1);
+    color: #00c853;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+.security-indicators {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.indicator-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    border-radius: var(--border-radius-md);
+    background: #fdfdfd;
+    border: 1px solid #f0f0f0;
+}
+
+.indicator-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.indicator-icon.green {
+    background: rgba(0, 200, 83, 0.15);
+    color: #00c853;
+}
+
+.indicator-text h4 {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--text-primary);
+    margin-bottom: 2px;
+}
+
+.indicator-text p {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+body.dark-mode .indicator-item {
+    background: var(--input-bg);
+    border-color: var(--border-color);
+}
